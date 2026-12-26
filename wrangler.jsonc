@@ -1,0 +1,8 @@
+{
+  "name": "par-perfeito",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": false,
+  // só o que está em public/ vai para o ar
+  "assets": { "directory": "./public" }
+}
